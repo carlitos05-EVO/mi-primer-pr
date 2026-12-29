@@ -41,7 +41,7 @@ No pongas un formulario si no hay nada detrás que reciba los datos.
 ## 5. Mensaje
 
 - **Idea central:** probamos nosotros las herramientas nuevas y a tu negocio solo llega lo que funciona.
-- **Titular de partida:** «Lo probamos nosotros. A ti te llega funcionando.»
+- **Titular de partida:** «Ayudamos a los negocios locales a trabajar mejor»
 - **Frase de apoyo:** «Hacemos y mejoramos la web de negocios de [zona]. Y cuando te compense, te ayudamos a usar la IA para quitarte trabajo de encima.»
 - «Consultoría de IA» explica qué es la empresa, pero no es el titular: un comerciante compra clientes y tiempo, no inteligencia artificial.
 
@@ -51,28 +51,29 @@ No pongas un formulario si no hay nada detrás que reciba los datos.
 
 Una página principal, en este orden:
 
-1. **Portada.** Titular, frase de apoyo, botón y zona. Todo visible sin bajar, en móvil y en portátil.
-2. **Qué hacemos.** Web nueva y mejora de tu web. Qué incluye cada una, en concreto. Sin precios: ni tarifa ni «desde». El precio se da en la llamada. [PENDIENTE: qué incluye y plazo]
-3. **Cómo se vería en tu negocio.** Tres ejemplos navegables: restaurante, taller y club deportivo. Son negocios inventados y cada uno lleva visible la etiqueta «Ejemplo».
-4. **Cómo trabajamos.** Llamada, propuesta con precio cerrado, primera versión, cambios y publicación. Qué hace el cliente en cada paso y qué hacen ellos.
-5. **Y la IA, ¿para qué?** Explicación honesta y breve: responder preguntas repetidas, ordenar reservas, preparar textos. Se plantea como siguiente paso, después de la web, y se mira caso por caso.
-6. **Quiénes somos.** Los dos socios, con foto real, nombre y una frase propia.
-7. **Preguntas.** Precio, plazos, de quién son la web y el dominio, cambios posteriores, mantenimiento. [PENDIENTE: respuestas reales]
-8. **Cierre.** Repite la invitación a la llamada, con WhatsApp, correo y zona.
+1. **Portada.** Titular, frase de apoyo, botón para agendar llamada e ilustración.
+2. **Servicios.** Cada uno con su explicación y lo que incluye, en dos grupos:
+   - Disponibles hoy: análisis de tu negocio, web nueva y mejora de tu web. Sin precios: se hablan en la llamada. [PENDIENTE: plazos]
+   - En preparación: chatbots y automatización de procesos. Se dice claramente que todavía no se venden.
+3. **Método.** Hablamos, te proponemos, lo ves antes, lo publicamos. Qué hace el cliente y qué hacen ellos.
+4. **Ejemplos.** Restaurante, taller y club deportivo, navegables. Son inventados y llevan la etiqueta «Ejemplo».
+5. **Nosotros.** Los dos socios, con foto real.
+6. **Preguntas frecuentes.**
+7. **Contacto.** Teléfonos, WhatsApp y propuesta de día y hora.
 
 Aparte: aviso legal, privacidad y cookies, marcados para que los revise un profesional.
 
 ## 7. Diseño
 
-**Sensación:** un taller pequeño y muy ordenado donde se prueban las cosas con cuidado. Cercana por el trato y premium por el detalle, no por el brillo.
+**Sensación:** consultoría profesional, minimalista y muy elegante. Mucho espacio en blanco, líneas finas y pocas cosas, bien explicadas.
 
-**Idea propia:** la portada es una mesa de pruebas. En ella está la web de un negocio de ejemplo y el visitante arrastra una línea para pasar del «antes» al «después». Es la única animación protagonista; el resto es discreto. El ejemplo lleva visible la etiqueta «Ejemplo».
+**Idea propia:** bajo el titular, una calle de comercios al anochecer dibujada a todo el ancho, con las luces encendidas: un taller, un restaurante y una tienda. Es la única imagen protagonista. Sin animaciones llamativas.
 
-**Logo:** solo letras, «CN Studio», con las iniciales C y N como pieza reconocible que también funcione sola en la foto de perfil de WhatsApp. Nada de probetas, átomos, chips ni batas.
+**Logo:** solo letras, «CN Studio». Nada de probetas, átomos, chips ni batas.
 
-**Color:** verde muy oscuro como dominante, blanco limpio para respirar y amarillo cálido solo para el botón y los detalles que hay que ver. Comprueba el contraste de todo el texto.
+**Color:** blanco, verde muy oscuro y grises verdosos. El único toque cálido es la luz de la ilustración. Comprueba el contraste de todo el texto.
 
-**Letra:** titulares con carácter y peso; texto en una letra muy legible, de 17 px o más.
+**Letra:** titulares en una letra con remates, fina y grande (Newsreader); texto en una letra limpia y legible, de 17 px (Instrument Sans).
 
 **Fotos:** reales, de ellos y de su zona. Mientras no las haya, deja el hueco marcado. Nunca personas generadas ni de banco haciéndose pasar por el equipo.
 
