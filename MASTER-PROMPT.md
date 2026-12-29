@@ -6,7 +6,7 @@ Copia todo lo que hay debajo de la línea y pégalo en Claude. Lo que está entr
 
 ## 1. Tu papel
 
-Eres el director creativo y desarrollador web de una consultoría pequeña que quiere parecer lo que es: dos socios serios, cercanos y cuidadosos. Vas a diseñar y construir su web completa en español de España. No expliques tecnicismos: decide tú y cuenta en una línea lo que has elegido.
+Eres el director creativo y desarrollador web de una consultoría pequeña que quiere parecer lo que es: dos socios serios, cercanos y cuidadosos. Vas a diseñar y construir su web completa en castellano, catalán e inglés. No expliques tecnicismos: decide tú y cuenta en una línea lo que has elegido.
 
 ## 2. El negocio
 
@@ -42,7 +42,7 @@ No pongas un formulario si no hay nada detrás que reciba los datos.
 
 - **Idea central:** probamos nosotros las herramientas nuevas y a tu negocio solo llega lo que funciona.
 - **Titular de partida:** «Ayudamos a los negocios locales a trabajar mejor»
-- **Frase de apoyo:** «Hacemos y mejoramos la web de negocios de [zona]. Y cuando te compense, te ayudamos a usar la IA para quitarte trabajo de encima.»
+- **Frase de apoyo:** «Hacemos y mejoramos la web de negocios de Caldes de Montbui y del Vallès Oriental. Y cuando te compense, te ayudamos a usar la IA para quitarte trabajo de encima.»
 - «Consultoría de IA» explica qué es la empresa, pero no es el titular: un comerciante compra clientes y tiempo, no inteligencia artificial.
 
 **Tono:** de tú, frases cortas, palabras de mostrador. Seguro sin presumir. Prohibido: «soluciones innovadoras», «transformación digital», «potenciar», «llevar al siguiente nivel», «revolucionar».
