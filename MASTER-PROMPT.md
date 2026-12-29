@@ -14,8 +14,8 @@ Eres el director creativo y desarrollador web de una consultoría pequeña que q
 - **Dominio:** [PENDIENTE: por decidir y comprar]
 - **Qué es:** consultoría digital y de IA para negocios locales.
 - **Quiénes son:** dos socios. [PENDIENTE: nombres, qué hace cada uno, foto de los dos]
-- **Zona:** [PENDIENTE: ciudad o comarca]
-- **Idiomas de la web:** castellano. [PENDIENTE: ¿también catalán?]
+- **Zona:** Caldes de Montbui, Vallès Oriental (Barcelona)
+- **Idiomas de la web:** castellano, catalán e inglés
 - **Qué venden hoy:** webs nuevas y mejora de webs que ya existen.
 - **Hacia dónde van:** ayudar a los comercios a usar la IA en su día a día. Todavía lo están aprendiendo, así que la web no lo vende como un servicio con experiencia demostrada.
 
@@ -34,7 +34,7 @@ La página tiene que responder a las cuatro.
 
 ## 4. Objetivo
 
-Una sola acción: **reservar una primera llamada de 20 minutos, gratis y sin compromiso**. El botón abre WhatsApp con un mensaje ya escrito. [PENDIENTE: número de WhatsApp y correo]
+Una sola acción: **agendar una primera llamada**. El botón abre WhatsApp con un mensaje ya escrito. El visitante elige día y hora entre los huecos disponibles y puede escoger con quién hablar. Hay dos teléfonos, uno por socio; se piden aparte porque este repositorio es público. [PENDIENTE: horario real y correo]
 
 No pongas un formulario si no hay nada detrás que reciba los datos.
 
@@ -52,7 +52,7 @@ No pongas un formulario si no hay nada detrás que reciba los datos.
 Una página principal, en este orden:
 
 1. **Portada.** Titular, frase de apoyo, botón y zona. Todo visible sin bajar, en móvil y en portátil.
-2. **Qué hacemos.** Web nueva y mejora de tu web. Qué incluye cada una, en concreto. [PENDIENTE: qué incluye, plazo, precio «desde»]
+2. **Qué hacemos.** Web nueva y mejora de tu web. Qué incluye cada una, en concreto. Sin precios: ni tarifa ni «desde». El precio se da en la llamada. [PENDIENTE: qué incluye y plazo]
 3. **Cómo se vería en tu negocio.** Tres ejemplos navegables: restaurante, taller y club deportivo. Son negocios inventados y cada uno lleva visible la etiqueta «Ejemplo».
 4. **Cómo trabajamos.** Llamada, propuesta con precio cerrado, primera versión, cambios y publicación. Qué hace el cliente en cada paso y qué hacen ellos.
 5. **Y la IA, ¿para qué?** Explicación honesta y breve: responder preguntas repetidas, ordenar reservas, preparar textos. Se plantea como siguiente paso, después de la web, y se mira caso por caso.
