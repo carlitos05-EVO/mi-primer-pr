@@ -1,4 +1,4 @@
-# Master prompt: web de la consultoría
+# Master prompt: web de CN Labs
 
 Copia todo lo que hay debajo de la línea y pégalo en Claude. Lo que está entre corchetes falta por confirmar. Mientras falte, la web no se lo inventa.
 
@@ -10,7 +10,8 @@ Eres el director creativo y desarrollador web de una consultoría pequeña que q
 
 ## 2. El negocio
 
-- **Nombre:** [PENDIENTE: nombre definitivo. Provisional: Trastienda]
+- **Nombre:** CN Labs. Se escribe siempre así, con espacio. «CN» son las iniciales de los dos socios; «Labs», porque prueban las cosas antes de llevarlas a un negocio.
+- **Dominio:** [PENDIENTE: por decidir y comprar]
 - **Qué es:** consultoría digital y de IA para negocios locales.
 - **Quiénes son:** dos socios. [PENDIENTE: nombres, qué hace cada uno, foto de los dos]
 - **Zona:** [PENDIENTE: ciudad o comarca]
@@ -39,8 +40,8 @@ No pongas un formulario si no hay nada detrás que reciba los datos.
 
 ## 5. Mensaje
 
-- **Idea central:** tú atiendes tu negocio; nosotros nos ocupamos de lo que pasa detrás.
-- **Titular de partida:** «Tú atiendes. Nosotros nos ocupamos de la trastienda.»
+- **Idea central:** probamos nosotros las herramientas nuevas y a tu negocio solo llega lo que funciona.
+- **Titular de partida:** «Lo probamos nosotros. A ti te llega funcionando.»
 - **Frase de apoyo:** «Hacemos y mejoramos la web de negocios de [zona]. Y cuando te compense, te ayudamos a usar la IA para quitarte trabajo de encima.»
 - «Consultoría de IA» explica qué es la empresa, pero no es el titular: un comerciante compra clientes y tiempo, no inteligencia artificial.
 
@@ -63,13 +64,15 @@ Aparte: aviso legal, privacidad y cookies, marcados para que los revise un profe
 
 ## 7. Diseño
 
-**Sensación:** la tienda de siempre que está impecable. Cercana por el trato y premium por el cuidado, no por el brillo.
+**Sensación:** un taller pequeño y muy ordenado donde se prueban las cosas con cuidado. Cercana por el trato y premium por el detalle, no por el brillo.
 
-**Idea propia:** la portada es la fachada de un comercio con la persiana bajada. Al bajar por la página, la persiana sube y deja ver la trastienda: una web, una reserva que entra, un mensaje contestado. Es la única animación protagonista; el resto es discreto. Si el nombre final no es Trastienda, busca otra idea que solo pueda tener ese nombre.
+**Idea propia:** la portada es una mesa de pruebas. En ella está la web de un negocio de ejemplo y el visitante arrastra una línea para pasar del «antes» al «después». Es la única animación protagonista; el resto es discreto. El ejemplo lleva visible la etiqueta «Ejemplo».
 
-**Color:** verde persiana muy oscuro como dominante, blanco esmaltado para respirar y amarillo de luz interior solo para el botón y los detalles que hay que ver. Comprueba el contraste de todo el texto.
+**Logo:** solo letras, «CN Labs», con las iniciales C y N como pieza reconocible que también funcione sola en la foto de perfil de WhatsApp. Nada de probetas, átomos, chips ni batas.
 
-**Letra:** titulares con carácter de rótulo de comercio; texto en una letra muy legible, de 17 px o más.
+**Color:** verde muy oscuro como dominante, blanco limpio para respirar y amarillo cálido solo para el botón y los detalles que hay que ver. Comprueba el contraste de todo el texto.
+
+**Letra:** titulares con carácter y peso; texto en una letra muy legible, de 17 px o más.
 
 **Fotos:** reales, de ellos y de su zona. Mientras no las haya, deja el hueco marcado. Nunca personas generadas ni de banco haciéndose pasar por el equipo.
 
