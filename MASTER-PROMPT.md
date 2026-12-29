@@ -34,7 +34,7 @@ La página tiene que responder a las cuatro.
 
 ## 4. Objetivo
 
-Una sola acción: **agendar una primera llamada**. El botón abre WhatsApp con un mensaje ya escrito. El visitante elige día y hora entre los huecos disponibles y puede escoger con quién hablar. Hay dos teléfonos, uno por socio; se piden aparte porque este repositorio es público. [PENDIENTE: horario real y correo]
+Una sola acción: **agendar una primera llamada**. El botón abre WhatsApp con un mensaje ya escrito. El visitante propone día y hora, o pide que le llamen cuanto antes, y puede escoger con quién hablar. No hay horario fijo: si están ocupados, le ofrecen otra hora. Hay dos teléfonos, uno por socio; se piden aparte porque este repositorio es público. [PENDIENTE: correo]
 
 No pongas un formulario si no hay nada detrás que reciba los datos.
 
